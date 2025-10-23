@@ -1,0 +1,6 @@
+{
+  "excellent": { "label": "Excellent (760+)", "baseAPR": 6.5 },
+  "good":      { "label": "Good (700–759)",  "baseAPR": 7.5 },
+  "fair":      { "label": "Fair (640–699)",  "baseAPR": 8.75 },
+  "poor":      { "label": "Poor (<640)",     "baseAPR": 10.5 }
+}
